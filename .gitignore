@@ -11,3 +11,5 @@ dir3/*
 
 .env*
 !.env.example
+
+"update .gitignore"
