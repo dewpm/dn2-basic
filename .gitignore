@@ -1,0 +1,13 @@
+app.ts
+README.md
+# ignore นามสกุลไฟล์
+# *.txt
+# ignore folder
+dir1/
+# Folder เปล่า git มันจะไม่ track ให้
+dir3/*
+!dir3/.gitkeep 
+# ยกเว้นไฟล์ .gitkeep
+
+.env*
+!.env.example
